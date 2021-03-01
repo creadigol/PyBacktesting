@@ -26,6 +26,7 @@
 
 """ This is the main module which execute the program """
 
+import utils.session
 import indicators.regression.linear_regression as lr
 import indicators.regression.mann_kendall as mk
 import charting as cht
@@ -40,7 +41,6 @@ class Main(Optimize):
         super().__call__()
         self.cht_ = cht.Charting(self.series, self.date_name,
                                  self.default_data, **self.indicator)
-
 
     def chart_signal(self):
         """Marks signal on chart (no entry, only when the indicators trigger a signal)"""

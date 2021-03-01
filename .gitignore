@@ -1,3 +1,5 @@
 ipynb_checkpoints_pycache__/
 idea/
 __pycache__/
+config.bat
+node_modules
